@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>FEScode</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="FEScode is a great encryption program. It relies on many complex encryption processes.">
+
+    <meta name="keywords" content="FEScode, FES, code, encryption, decryption, تشفير, فك تشفير">
+
+    <meta name="author" content="Yassin 2bo3isha">
+</head>
+<body>
+<form id="myForm">
+
+    <div id="old">
+        <textarea id="old_text" autofocus required placeholder="Text to encrypt/decrypt">Yassin aboaisha</textarea>
+    </div>
+
+    <div id="bass">
+        <input id="password" type="password"
+               placeholder="3–6 chars, 1 number & 1 symbol"
+               minlength="3"
+               maxlength="6"
+               pattern="(?=.*\d)(?=.*[^a-zA-Z0-9]).{3,6}"
+               title="Password must be 3-6 chars with at least 1 number and 1 symbol"
+        >
+        <button id="eye" type="button">👁️</button>
+
+        <script>
+            eye.onclick = () => {
+                if (password.type == "password") {
+                    password.type = "text";
+                }
+                else if (password.type == "text") {
+                    password.type = "password";
+                }
+            };
+        </script>
+    </div>
+    <div id="button">
+        <button class="button" id="encryption" type="submit">
+            encryption
+        </button>
+
+        <button class="button" id="decryption" type="submit">
+            decryption
+        </button>
+        <script>
+            myForm.onsubmit = e => {
+                e.preventDefault();
+            };
+        </script>
+    </div>
+    <div id="new">
+        <textarea id="new_text" readonly></textarea>
+    </div>
+
+</form>
+<script src="FEScode.js"></script>
+<link rel="stylesheet" href="FEScode.css">
+</body>
+</html>
